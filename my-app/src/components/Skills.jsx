@@ -97,7 +97,7 @@ function Skills() {
       </div>
       <p className="skills-foot">
         <span>Mandarin (native) · English (professional)</span>
-        <span>CFA Level I candidate, exam November 2026</span>
+        <span>CFA Level I candidate, sat the November 2026 exam, results pending</span>
       </p>
     </div>
   )
